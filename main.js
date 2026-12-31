@@ -150,7 +150,7 @@ function createSparkText() {
   const mobile = window.innerWidth < 600;
 
   const width = Math.min(window.innerWidth * 0.96, 750);
-  const height = mobile ? 220 : 190;
+  const height = mobile ? 280 : 190;
 
   offscreen.width = Math.ceil(width);
   offscreen.height = height;
@@ -161,7 +161,7 @@ function createSparkText() {
   // Большая надпись
 
   if (mobile) {
-    offCtx.font = 'bold 29px Georgia';
+    offCtx.font = 'bold 35px Georgia';
 
     offCtx.fillText('С Новым годом,', width / 2, 35);
 
@@ -174,35 +174,22 @@ function createSparkText() {
 
   // Маленькая надпись
 
-  offCtx.font = mobile ? '12px Georgia' : '18px Georgia';
+  offCtx.font = mobile ? '35px Georgia' : '45px Georgia';
 
   if (mobile) {
-    offCtx.fillText('Пусть впереди нас ждёт', width / 2, 125);
-
-    offCtx.fillText(
-      'ещё много счастливых моментов,',
-      width / 2,
-      150,
-      width - 10,
-    );
-
-    offCtx.fillText('тёплых встреч и прекрасных', width / 2, 175);
-
-    offCtx.fillText('воспоминаний!', width / 2, 200);
+    offCtx.fillText('Пусть впереди', width / 2, 125);
+    offCtx.fillText('нас ждёт ещё много', width / 2, 150);
+    offCtx.fillText('счастливых моментов,', width / 2, 175);
+    offCtx.fillText('тёплых встреч и', width / 2, 200);
+    offCtx.fillText('прекрасных', width / 2, 225);
+    offCtx.fillText('воспоминаний!', width / 2, 250);
   } else {
     offCtx.fillText(
       'Пусть впереди нас ждёт ещё много счастливых моментов,',
       width / 2,
       115,
-      width - 20,
     );
-
-    offCtx.fillText(
-      'тёплых встреч и прекрасных воспоминаний!',
-      width / 2,
-      150,
-      width - 20,
-    );
+    offCtx.fillText('тёплых встреч и прекрасных воспоминаний!', width / 2, 150);
   }
 
   // Превращаем буквы в координаты частиц
