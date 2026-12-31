@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lobster&display=swap"
+      rel="stylesheet"
+    />
+    <title>I Love You</title>
+  </head>
+  <body>
+    <main class="scene" id="intro">
+      <div class="stars"></div>
+
+      <div class="intro-content">
+        <p class="subtitle">✨ Особенное новогоднее послание ✨</p>
+
+        <div class="envelope" id="envelope">
+          <div class="envelope-back"></div>
+          <div class="letter-preview">❤️</div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <div class="wax-seal">❤</div>
+        </div>
+
+        <h1>Для Айзат ❤️</h1>
+
+        <p class="description">
+          В эту волшебную зимнюю ночь для тебя приготовлен особенный сюрприз...
+        </p>
+
+        <button id="startBtn">Начать волшебство ✨</button>
+      </div>
+    </main>
+    <section class="letter-scene hidden" id="letterScene">
+      <div class="parchment">
+        <div class="letter-decoration">✦ ❤️ ✦</div>
+
+        <h2>Жаным!</h2>
+
+        <p id="letterText"></p>
+
+        <div class="signature">
+          С любовью,<br />
+          твой любимый ❤️
+        </div>
+        <button id="finalButton" class="hidden">
+          Наше волшебство продолжается ❤️
+        </button>
+      </div>
+    </section>
+    <section class="final-scene hidden" id="finalScene">
+      <canvas id="fireworksCanvas"></canvas>
+    </section>
+  </body>
+  <script src="main.js"></script>
+</html>
